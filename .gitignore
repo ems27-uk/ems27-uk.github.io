@@ -1,5 +1,10 @@
-# Keep this repository README-only.
+# Ignore all local/source material by default.
 *
-!.gitignore
-!README.md
-!index.html
+
+# Keep only the public GitHub Pages site and repository documentation.
+!/.gitignore
+!/.nojekyll
+!/README.md
+!/*.html
+!/images/
+!/images/**
