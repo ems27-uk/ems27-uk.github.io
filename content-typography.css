@@ -1,0 +1,12 @@
+:root {
+  --content-heading-font: 'Space Grotesk', sans-serif;
+  --content-body-font: Inter, sans-serif;
+  --content-title-size: clamp(40px, 7vw, 80px);
+  --content-section-size: clamp(28px, 4vw, 40px);
+  --content-subheading-size: 24px;
+  --content-card-title-size: 21px;
+  --content-body-size: 18px;
+  --content-detail-size: 16px;
+  --content-label-size: 14px;
+  --content-body-leading: 1.65;
+}
