@@ -1,4 +1,9 @@
-# Ignore all local/source material by default.
+# Explicitly local-only working folders.
+/data/
+/todo/
+/.idea/
+
+# Ignore all other local/source material by default.
 *
 
 # Keep only the public GitHub Pages site and repository documentation.
@@ -8,3 +13,4 @@
 !/*.html
 !/images/
 !/images/**
+/images/
