@@ -1,25 +1,36 @@
 :root {
   --site-max-width: 1280px;
-  --content-heading-font: 'Space Grotesk', sans-serif;
-  --content-body-font: Inter, sans-serif;
-  --content-title-size: clamp(40px, 7vw, 80px);
-  --content-section-size: clamp(28px, 4vw, 40px);
-  --content-subheading-size: 24px;
-  --content-card-title-size: 21px;
-  --content-body-size: 18px;
-  --content-detail-size: 16px;
-  --content-label-size: 14px;
+  --site-font: Inter, system-ui, sans-serif;
+  --site-zoom: 0.8;
+  --content-zoom: 1.05;
+  --heading-size: 1.5rem;
+  --copy-size: 0.945rem;
+  --home-title-size: clamp(2.5rem, 7vw, 5rem);
+  --content-title-size: calc(var(--home-title-size) * 0.9);
+  --content-section-size: calc(var(--heading-size) / var(--site-zoom) / var(--content-zoom));
+  --content-subheading-size: 1.2rem;
+  --content-card-title-size: 1.3125rem;
+  --content-body-size: calc(var(--copy-size) / var(--site-zoom) / var(--content-zoom));
+  --content-detail-size: var(--content-body-size);
+  --footer-detail-size: calc(var(--copy-size) / var(--site-zoom));
+  --content-label-size: 0.875rem;
   --content-body-leading: 1.65;
 }
 
 body {
-  zoom: 0.8;
+  font-family: var(--site-font);
+  zoom: var(--site-zoom);
+}
+
+:is(header, [data-site-header]) ~ :is(main, section) {
+  zoom: var(--content-zoom);
 }
 
 @media (max-width: 640px) {
   :root {
     --site-gutter: 16px;
-    --content-title-size: clamp(28px, 7vw, 40px);
+    --site-zoom: 1;
+    --home-title-size: clamp(1.75rem, 7vw, 2.5rem);
     --header-society-logo: 130px;
     --header-ems-logo: 96px;
     --header-ems-crop: 80px;
@@ -28,10 +39,6 @@ body {
     --header-nav-width: 100%;
     --header-nav-order: 1;
     --footer-ems-logo: 88px;
-  }
-
-  body {
-    zoom: 1;
   }
 
   footer a {
