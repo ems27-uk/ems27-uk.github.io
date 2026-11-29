@@ -3,9 +3,9 @@ const footerSlot = document.querySelector('[data-site-footer]');
 
 headerSlot.outerHTML = `
 <header style="background:#F2F5F2">
-  <div style="max-width:1160px;margin:0 auto;padding:0 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 28px">
-    <img src="images/bernoulli-society-logo.jpg" alt="Bernoulli Society for Mathematical Statistics and Probability" style="width:230px;height:auto;display:block;flex:none;margin:6px 0;mix-blend-mode:multiply">
-    <nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:center;flex:1 1 380px">
+  <div style="max-width:var(--site-max-width, 1280px);margin:0 auto;padding:0 var(--site-gutter, 32px) 6px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 28px">
+    <img src="images/bernoulli-society-logo.jpg" alt="Bernoulli Society for Mathematical Statistics and Probability" style="width:var(--header-society-logo, 230px);height:auto;display:block;flex:none;margin:6px 0;mix-blend-mode:multiply">
+    <nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:var(--header-nav-gap, 6px 28px);justify-content:center;flex:1 1 var(--header-nav-width, 380px);order:var(--header-nav-order, 0)">
       ${[
         ['index.html', 'Home'],
         ['About.html', 'About'],
@@ -13,10 +13,11 @@ headerSlot.outerHTML = `
         ['Speakers.html', 'Plenary speakers'],
         ['Committees.html', 'Committees'],
         ['Venue.html', 'Venue'],
+        ['Contact.html', 'Contact'],
       ].map(([url, label]) => `<a href="${url}" style="color:#16391C;text-decoration:none;font-family:Inter,sans-serif;font-weight:600;font-size:16px;padding:12px 2px 9px;border-bottom:3px solid transparent">${label}</a>`).join('\n')}
     </nav>
-    <div style="width:175px;height:145px;flex:none;position:relative;overflow:hidden">
-      <img src="images/ems2027-logo.png" alt="EMS 2027 Coventry logo" style="width:175px;height:175px;display:block;position:absolute;top:-15px;left:0">
+    <div style="width:var(--header-ems-logo, 175px);height:var(--header-ems-crop, 145px);flex:none;position:relative;overflow:hidden">
+      <img src="images/ems2027-logo.png" alt="EMS 2027 Coventry logo" style="width:var(--header-ems-logo, 175px);height:var(--header-ems-logo, 175px);display:block;position:absolute;top:var(--header-ems-offset, -15px);left:0">
     </div>
   </div>
 </header>
@@ -24,9 +25,9 @@ headerSlot.outerHTML = `
 
 footerSlot.outerHTML = `
 <footer style="background:#F2F5F2;border-top:1px solid #D3DAD4">
-  <div style="max-width:1160px;margin:0 auto;padding:8px 32px 4px;display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between">
+  <div style="max-width:var(--site-max-width, 1280px);margin:0 auto;padding:8px var(--site-gutter, 32px) 4px;display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between">
     <div style="flex:1 1 320px;min-width:0;display:flex;align-items:center;gap:24px">
-      <img src="images/ems2027-logo.png" alt="EMS 2027, Coventry, University of Warwick" style="display:block;flex:none;width:135px;height:auto">
+      <img src="images/ems2027-logo.png" alt="EMS 2027, Coventry, University of Warwick" style="display:block;flex:none;width:var(--footer-ems-logo, 135px);height:auto">
       <div>
         <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:26px;color:#16391C">EMS 2027</div>
         <div style="font-family:Inter,sans-serif;font-size:15px;line-height:1.6;color:#3C4B40;margin-top:8px">European Meeting of Statisticians<br>23&ndash;27 August 2027 &middot; Coventry, UK</div>

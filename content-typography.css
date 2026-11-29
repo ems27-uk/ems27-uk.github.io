@@ -1,4 +1,5 @@
 :root {
+  --site-max-width: 1280px;
   --content-heading-font: 'Space Grotesk', sans-serif;
   --content-body-font: Inter, sans-serif;
   --content-title-size: clamp(40px, 7vw, 80px);
@@ -9,4 +10,31 @@
   --content-detail-size: 16px;
   --content-label-size: 14px;
   --content-body-leading: 1.65;
+}
+
+body {
+  zoom: 0.8;
+}
+
+@media (max-width: 640px) {
+  :root {
+    --site-gutter: 16px;
+    --content-title-size: clamp(28px, 7vw, 40px);
+    --header-society-logo: 130px;
+    --header-ems-logo: 96px;
+    --header-ems-crop: 80px;
+    --header-ems-offset: -8px;
+    --header-nav-gap: 2px 16px;
+    --header-nav-width: 100%;
+    --header-nav-order: 1;
+    --footer-ems-logo: 88px;
+  }
+
+  body {
+    zoom: 1;
+  }
+
+  footer a {
+    overflow-wrap: anywhere;
+  }
 }
