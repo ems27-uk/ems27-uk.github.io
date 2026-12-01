@@ -10,47 +10,86 @@
   <body>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-    <style>body{margin:0;font-family:var(--site-font);background:#F2F5F2}a:focus-visible{outline:3px solid #2E7A1D;outline-offset:3px}a.pc:hover{box-shadow:0 8px 24px rgba(22,57,28,.14);transform:translateY(-2px)}.dr{position:absolute;opacity:0;pointer-events:none}.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}.tabs label{cursor:pointer;padding:12px 20px;border-radius:999px;border:2px solid #3B7F27;color:#3B7F27;background:#FFFFFF;font-family:var(--site-font);font-weight:600;font-size:0.9375rem;line-height:1.2}.panel{display:none}#day1:checked~.tabs label[for=day1]{background:#3B7F27;color:#FFFFFF}#day1:checked~.panels .p1{display:block}#day1:focus-visible~.tabs label[for=day1]{outline:3px solid #2E7A1D;outline-offset:3px}#day2:checked~.tabs label[for=day2]{background:#3B7F27;color:#FFFFFF}#day2:checked~.panels .p2{display:block}#day2:focus-visible~.tabs label[for=day2]{outline:3px solid #2E7A1D;outline-offset:3px}#day3:checked~.tabs label[for=day3]{background:#3B7F27;color:#FFFFFF}#day3:checked~.panels .p3{display:block}#day3:focus-visible~.tabs label[for=day3]{outline:3px solid #2E7A1D;outline-offset:3px}#day4:checked~.tabs label[for=day4]{background:#3B7F27;color:#FFFFFF}#day4:checked~.panels .p4{display:block}#day4:focus-visible~.tabs label[for=day4]{outline:3px solid #2E7A1D;outline-offset:3px}#day5:checked~.tabs label[for=day5]{background:#3B7F27;color:#FFFFFF}#day5:checked~.panels .p5{display:block}#day5:focus-visible~.tabs label[for=day5]{outline:3px solid #2E7A1D;outline-offset:3px}</style>
+    <style>body{margin:0;font-family:var(--site-font);background:#F2F5F2}a:focus-visible{outline:3px solid #2E7A1D;outline-offset:3px}a.pc:hover{box-shadow:0 8px 24px rgba(22,57,28,.14);transform:translateY(-2px)}.dr{position:absolute;opacity:0;pointer-events:none}.tabs{display:flex;flex-wrap:wrap;gap:var(--space-8);margin-top:var(--space-24)}.tabs label{cursor:pointer;padding:var(--space-12) var(--space-16);border-radius:999px;border:2px solid #3B7F27;color:#3B7F27;background:#FFFFFF;font-family:var(--site-font);font-weight:600;font-size:0.9375rem;line-height:1.2}.panel{display:none}#day1:checked~.tabs label[for=day1]{background:#3B7F27;color:#FFFFFF}#day1:checked~.panels .p1{display:block}#day1:focus-visible~.tabs label[for=day1]{outline:3px solid #2E7A1D;outline-offset:3px}#day2:checked~.tabs label[for=day2]{background:#3B7F27;color:#FFFFFF}#day2:checked~.panels .p2{display:block}#day2:focus-visible~.tabs label[for=day2]{outline:3px solid #2E7A1D;outline-offset:3px}#day3:checked~.tabs label[for=day3]{background:#3B7F27;color:#FFFFFF}#day3:checked~.panels .p3{display:block}#day3:focus-visible~.tabs label[for=day3]{outline:3px solid #2E7A1D;outline-offset:3px}#day4:checked~.tabs label[for=day4]{background:#3B7F27;color:#FFFFFF}#day4:checked~.panels .p4{display:block}#day4:focus-visible~.tabs label[for=day4]{outline:3px solid #2E7A1D;outline-offset:3px}#day5:checked~.tabs label[for=day5]{background:#3B7F27;color:#FFFFFF}#day5:checked~.panels .p5{display:block}#day5:focus-visible~.tabs label[for=day5]{outline:3px solid #2E7A1D;outline-offset:3px}</style>
     <div style="background:#F2F5F2">
       <div data-site-header></div>
+      <main class="site-main">
       <section style="background:#3B7F27;position:relative;overflow:hidden">
-        <div style="max-width:var(--site-max-width, 1280px);margin:0 auto;padding:40px var(--site-gutter, 32px) 40px;position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:24px">
+        <div class="site-container section-container" style="position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-24)">
           <div style="flex:1 1 420px;min-width:0">
-            <div style="font-family:var(--site-font);font-weight:600;font-size:var(--content-label-size);letter-spacing:.18em;text-transform:uppercase;color:#FFD97A;margin-bottom:14px">Plenary speakers</div>
+            <div style="font-family:var(--site-font);font-weight:600;font-size:var(--content-label-size);letter-spacing:.18em;text-transform:uppercase;color:#FFD97A;margin-bottom:var(--space-16)">Plenary speakers</div>
             <h1 style="margin:0;font-family:var(--site-font);font-weight:700;font-size:var(--content-title-size);line-height:1.05;color:#FFFFFF">Plenary speakers</h1>
           </div>
         </div>
       </section>
       <section id="speakers" style="background:#F2F5F2;scroll-margin-top:0">
-        <div style="max-width:var(--site-max-width, 1280px);margin:0 auto;padding:36px var(--site-gutter, 32px)">
-          <div style="display:flex;flex-wrap:wrap;gap:18px;margin-top:0">
-            <div style="flex:1 1 320px;min-width:0;background:#FFFFFF;border-radius:14px;padding:24px 26px;border:1px solid #D3DAD4"><a href="https://www.ma.imperial.ac.uk/~hbattey/" target="_blank" rel="noopener" style="font-family:var(--site-font);font-weight:700;font-size:var(--content-card-title-size);line-height:1.25;color:#16391C;text-decoration:underline;text-decoration-color:#B34A00;text-underline-offset:4px">Heather Battey</a>
-              <div style="font-family:var(--site-font);font-weight:600;font-size:var(--content-detail-size);color:#16391C;margin-top:8px">Imperial College London</div>
-              <div style="font-family:var(--site-font);font-size:var(--content-detail-size);color:#3C4B40;margin-top:2px">(United Kingdom)</div>
-            </div>
-            <div style="flex:1 1 320px;min-width:0;background:#FFFFFF;border-radius:14px;padding:24px 26px;border:1px solid #D3DAD4"><a href="https://adalalyan.github.io/" target="_blank" rel="noopener" style="font-family:var(--site-font);font-weight:700;font-size:var(--content-card-title-size);line-height:1.25;color:#16391C;text-decoration:underline;text-decoration-color:#B34A00;text-underline-offset:4px">Arnak Dalalyan</a>
-              <div style="font-family:var(--site-font);font-weight:600;font-size:var(--content-detail-size);color:#16391C;margin-top:8px">ENSAE, Institut Polytechnique de Paris</div>
-              <div style="font-family:var(--site-font);font-size:var(--content-detail-size);color:#3C4B40;margin-top:2px">(France)</div>
-            </div>
-            <div style="flex:1 1 320px;min-width:0;background:#FFFFFF;border-radius:14px;padding:24px 26px;border:1px solid #D3DAD4"><a href="https://www.dpmms.cam.ac.uk/~rds37" target="_blank" rel="noopener" style="font-family:var(--site-font);font-weight:700;font-size:var(--content-card-title-size);line-height:1.25;color:#16391C;text-decoration:underline;text-decoration-color:#B34A00;text-underline-offset:4px">Rajen Shah</a>
-              <div style="font-family:var(--site-font);font-weight:600;font-size:var(--content-detail-size);color:#16391C;margin-top:8px">University of Cambridge</div>
-              <div style="font-family:var(--site-font);font-size:var(--content-detail-size);color:#3C4B40;margin-top:2px">(United Kingdom)</div>
-            </div>
-            <div style="flex:1 1 320px;min-width:0;background:#FFFFFF;border-radius:14px;padding:24px 26px;border:1px solid #D3DAD4"><a href="http://sites.fas.harvard.edu/~prs499/index.html" target="_blank" rel="noopener" style="font-family:var(--site-font);font-weight:700;font-size:var(--content-card-title-size);line-height:1.25;color:#16391C;text-decoration:underline;text-decoration-color:#B34A00;text-underline-offset:4px">Pragya Sur</a>
-              <div style="font-family:var(--site-font);font-weight:600;font-size:var(--content-detail-size);color:#16391C;margin-top:8px">Harvard University</div>
-              <div style="font-family:var(--site-font);font-size:var(--content-detail-size);color:#3C4B40;margin-top:2px">(USA)</div>
-            </div>
-            <div style="flex:1 1 320px;min-width:0;background:#FFFFFF;border-radius:14px;padding:24px 26px;border:1px solid #D3DAD4"><a href="https://voices.uchicago.edu/willett/" target="_blank" rel="noopener" style="font-family:var(--site-font);font-weight:700;font-size:var(--content-card-title-size);line-height:1.25;color:#16391C;text-decoration:underline;text-decoration-color:#B34A00;text-underline-offset:4px">Rebecca Willett</a>
-              <div style="font-family:var(--site-font);font-weight:600;font-size:var(--content-detail-size);color:#16391C;margin-top:8px">University of Chicago</div>
-              <div style="font-family:var(--site-font);font-size:var(--content-detail-size);color:#3C4B40;margin-top:2px">(USA)</div>
-            </div>
-            <div style="flex:1 1 320px;min-width:0;background:#FFFFFF;border-radius:14px;padding:24px 26px;border:1px solid #D3DAD4"><a href="http://www.columbia.edu/~my2550/" target="_blank" rel="noopener" style="font-family:var(--site-font);font-weight:700;font-size:var(--content-card-title-size);line-height:1.25;color:#16391C;text-decoration:underline;text-decoration-color:#B34A00;text-underline-offset:4px">Ming Yuan</a><span style="font-family:var(--site-font);font-weight:600;font-size:var(--content-detail-size);color:#B34A00;margin-left:8px;white-space:nowrap">(Forum Lecture)</span>
-              <div style="font-family:var(--site-font);font-weight:600;font-size:var(--content-detail-size);color:#16391C;margin-top:8px">Columbia University</div>
-              <div style="font-family:var(--site-font);font-size:var(--content-detail-size);color:#3C4B40;margin-top:2px">(USA)</div>
-            </div>
+        <div class="site-container section-container">
+          <div class="speaker-grid">
+            <article class="speaker-card">
+              <a class="speaker-portrait" href="https://www.ma.imperial.ac.uk/~hbattey/" target="_blank" rel="noopener" aria-label="Heather Battey's profile" style="--portrait-position:50% 10%">
+                <img src="images/speakers/heather-battey.png" alt="Portrait of Heather Battey" width="232" height="232" loading="lazy" decoding="async">
+              </a>
+              <div class="speaker-details">
+                <h2 class="speaker-name"><a href="https://www.ma.imperial.ac.uk/~hbattey/" target="_blank" rel="noopener">Heather Battey</a></h2>
+                <p class="speaker-affiliation">Imperial College London</p>
+                <p class="speaker-country">(United Kingdom)</p>
+              </div>
+            </article>
+            <article class="speaker-card">
+              <a class="speaker-portrait" href="https://adalalyan.github.io/" target="_blank" rel="noopener" aria-label="Arnak Dalalyan's profile" style="--portrait-position:50% 5%">
+                <img src="images/speakers/arnak-dalalyan.jpg" alt="Portrait of Arnak Dalalyan" width="232" height="232" loading="lazy" decoding="async">
+              </a>
+              <div class="speaker-details">
+                <h2 class="speaker-name"><a href="https://adalalyan.github.io/" target="_blank" rel="noopener">Arnak Dalalyan</a></h2>
+                <p class="speaker-affiliation">ENSAE, Institut Polytechnique de Paris</p>
+                <p class="speaker-country">(France)</p>
+              </div>
+            </article>
+            <article class="speaker-card">
+              <a class="speaker-portrait" href="https://www.dpmms.cam.ac.uk/~rds37" target="_blank" rel="noopener" aria-label="Rajen Shah's profile" style="--portrait-position:50% 0%">
+                <img src="images/speakers/rajen-shah.jpg" alt="Portrait of Rajen Shah" width="232" height="232" loading="lazy" decoding="async">
+              </a>
+              <div class="speaker-details">
+                <h2 class="speaker-name"><a href="https://www.dpmms.cam.ac.uk/~rds37" target="_blank" rel="noopener">Rajen Shah</a></h2>
+                <p class="speaker-affiliation">University of Cambridge</p>
+                <p class="speaker-country">(United Kingdom)</p>
+              </div>
+            </article>
+            <article class="speaker-card">
+              <a class="speaker-portrait" href="http://sites.fas.harvard.edu/~prs499/index.html" target="_blank" rel="noopener" aria-label="Pragya Sur's profile" style="--portrait-position:50% 15%">
+                <img src="images/speakers/pragya-sur.jpg" alt="Portrait of Pragya Sur" width="232" height="232" loading="lazy" decoding="async">
+              </a>
+              <div class="speaker-details">
+                <h2 class="speaker-name"><a href="http://sites.fas.harvard.edu/~prs499/index.html" target="_blank" rel="noopener">Pragya Sur</a></h2>
+                <p class="speaker-affiliation">Harvard University</p>
+                <p class="speaker-country">(USA)</p>
+              </div>
+            </article>
+            <article class="speaker-card">
+              <a class="speaker-portrait" href="https://voices.uchicago.edu/willett/" target="_blank" rel="noopener" aria-label="Rebecca Willett's profile" style="--portrait-position:50% 10%">
+                <img src="images/speakers/rebecca-willett.jpg" alt="Portrait of Rebecca Willett" width="232" height="232" loading="lazy" decoding="async">
+              </a>
+              <div class="speaker-details">
+                <h2 class="speaker-name"><a href="https://voices.uchicago.edu/willett/" target="_blank" rel="noopener">Rebecca Willett</a></h2>
+                <p class="speaker-affiliation">University of Chicago</p>
+                <p class="speaker-country">(USA)</p>
+              </div>
+            </article>
+            <article class="speaker-card">
+              <a class="speaker-portrait speaker-portrait--ming" href="http://www.columbia.edu/~my2550/" target="_blank" rel="noopener" aria-label="Ming Yuan's profile" style="--portrait-position:25% 50%">
+                <img src="images/speakers/ming-yuan.jpg" alt="Portrait of Ming Yuan" width="232" height="232" loading="lazy" decoding="async">
+              </a>
+              <div class="speaker-details">
+                <h2 class="speaker-name"><a href="http://www.columbia.edu/~my2550/" target="_blank" rel="noopener">Ming Yuan</a></h2>
+                <p class="speaker-role">Forum Lecture</p>
+                <p class="speaker-affiliation">Columbia University</p>
+                <p class="speaker-country">(USA)</p>
+              </div>
+            </article>
           </div>
         </div>
       </section>
+      </main>
       <div data-site-footer></div>
     </div>
   </body>

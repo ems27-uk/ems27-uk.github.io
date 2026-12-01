@@ -6,43 +6,47 @@
     <title>EMS 2027 – Home</title>
     <script src="site-layout.js" defer></script>
     <link rel="stylesheet" href="content-typography.css">
-  </head>
-  <body>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-    <style>body{margin:0;font-family:var(--site-font);background:#F2F5F2}a:focus-visible{outline:3px solid #2E7A1D;outline-offset:3px}a.pc:hover{box-shadow:0 8px 24px rgba(22,57,28,.14);transform:translateY(-2px)}.dr{position:absolute;opacity:0;pointer-events:none}.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}.tabs label{cursor:pointer;padding:12px 20px;border-radius:999px;border:2px solid #3B7F27;color:#3B7F27;background:#FFFFFF;font-family:var(--site-font);font-weight:600;font-size:0.9375rem;line-height:1.2}.panel{display:none}#day1:checked~.tabs label[for=day1]{background:#3B7F27;color:#FFFFFF}#day1:checked~.panels .p1{display:block}#day1:focus-visible~.tabs label[for=day1]{outline:3px solid #2E7A1D;outline-offset:3px}#day2:checked~.tabs label[for=day2]{background:#3B7F27;color:#FFFFFF}#day2:checked~.panels .p2{display:block}#day2:focus-visible~.tabs label[for=day2]{outline:3px solid #2E7A1D;outline-offset:3px}#day3:checked~.tabs label[for=day3]{background:#3B7F27;color:#FFFFFF}#day3:checked~.panels .p3{display:block}#day3:focus-visible~.tabs label[for=day3]{outline:3px solid #2E7A1D;outline-offset:3px}#day4:checked~.tabs label[for=day4]{background:#3B7F27;color:#FFFFFF}#day4:checked~.panels .p4{display:block}#day4:focus-visible~.tabs label[for=day4]{outline:3px solid #2E7A1D;outline-offset:3px}#day5:checked~.tabs label[for=day5]{background:#3B7F27;color:#FFFFFF}#day5:checked~.panels .p5{display:block}#day5:focus-visible~.tabs label[for=day5]{outline:3px solid #2E7A1D;outline-offset:3px}</style>
-    <div style="background:#F2F5F2">
+  </head>
+  <body class="home-page">
+    <div class="site-shell">
       <div data-site-header></div>
-      <section style="background:#3B7F27;position:relative;overflow:hidden">
-        <div style="max-width:var(--site-max-width, 1280px);margin:0 auto;padding:36px var(--site-gutter, 32px);position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:32px">
-          <div style="flex:1 1 520px;min-width:0">
-            <div style="font-family:var(--site-font);font-weight:600;font-size:var(--content-label-size);letter-spacing:.18em;text-transform:uppercase;color:#FFD97A;margin-bottom:18px">36th European Meeting of Statisticians</div>
-            <h1 style="margin:0;font-family:var(--site-font);font-weight:700;font-size:var(--home-title-size);line-height:1.05;letter-spacing:.01em;color:#FFFFFF">EMS 2027</h1>
-            <div style="font-family:var(--site-font);font-weight:500;font-size:clamp(1.5rem,3.4vw,2.375rem);color:#FFFFFF;margin-top:26px">Monday 23 – Friday 27 August 2027</div>
-            <div style="font-family:var(--site-font);font-weight:500;font-size:clamp(1.25rem,2.6vw,1.75rem);color:#FFD97A;margin-top:8px">University of Warwick · Coventry, UK</div>
-            <p style="max-width:560px;font-family:var(--site-font);font-size:var(--content-body-size);line-height:var(--content-body-leading);color:#DDEBD6;margin:28px 0 36px">The main conference in statistics and probability in Europe, sponsored by the European Regional Committee of the Bernoulli Society.</p>
-            <div style="display:flex;flex-wrap:wrap;gap:14px"><a href="Program.html" style="display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border-radius:999px;background:#FFD97A;color:#16391C;border:2px solid #FFD97A;font-family:var(--site-font);font-weight:600;font-size:var(--content-detail-size);text-decoration:none">Program</a><a href="Speakers.html" style="display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border-radius:999px;background:transparent;color:#FFFFFF;border:2px solid #FFFFFF;font-family:var(--site-font);font-weight:600;font-size:var(--content-detail-size);text-decoration:none">Plenary speakers</a></div>
+      <main class="site-main">
+        <section class="home-hero" aria-labelledby="home-title">
+          <div class="site-container home-layout">
+            <div>
+              <p class="home-label">36th European Meeting of Statisticians</p>
+              <h1 class="home-title" id="home-title">EMS 2027</h1>
+              <p class="home-date">Monday 23 – Friday 27 August 2027</p>
+              <p class="home-location">University of Warwick · Coventry, UK</p>
+              <p class="home-description">The main conference in statistics and probability in Europe, sponsored by the European Regional Committee of the Bernoulli Society.</p>
+              <div class="home-actions">
+                <a class="primary-action" href="Program.html">Program</a>
+                <a href="Speakers.html">Plenary speakers</a>
+              </div>
+            </div>
+            <aside class="home-facts" aria-label="Meeting facts">
+              <div>
+                <h2>23–27 Aug 2027</h2>
+                <p>Monday to Friday</p>
+              </div>
+              <div>
+                <h2>Coventry, UK</h2>
+                <p>Hosted at the University of Warwick</p>
+              </div>
+              <div>
+                <h2>36th meeting</h2>
+                <p>Since the first, in Dublin, 1962</p>
+              </div>
+              <div>
+                <h2>Bernoulli Society</h2>
+                <p>Sponsored by its European Regional Committee</p>
+              </div>
+            </aside>
           </div>
-          <aside aria-label="Meeting facts" style="flex:1 1 360px;min-width:0;display:flex;flex-wrap:wrap;gap:18px 24px">
-            <div style="flex:1 1 160px;min-width:0;padding:6px 0">
-              <div style="font-family:var(--site-font);font-weight:700;font-size:var(--content-subheading-size);line-height:1.1;color:#FFD97A">23–27 Aug 2027</div>
-              <div style="font-family:var(--site-font);font-size:var(--content-detail-size);line-height:1.5;color:#FFFFFF;margin-top:6px">Monday to Friday</div>
-            </div>
-            <div style="flex:1 1 160px;min-width:0;padding:6px 0">
-              <div style="font-family:var(--site-font);font-weight:700;font-size:var(--content-subheading-size);line-height:1.1;color:#FFD97A">Coventry, UK</div>
-              <div style="font-family:var(--site-font);font-size:var(--content-detail-size);line-height:1.5;color:#FFFFFF;margin-top:6px">Hosted at the University of Warwick</div>
-            </div>
-            <div style="flex:1 1 160px;min-width:0;padding:6px 0">
-              <div style="font-family:var(--site-font);font-weight:700;font-size:var(--content-subheading-size);line-height:1.1;color:#FFD97A">36th meeting</div>
-              <div style="font-family:var(--site-font);font-size:var(--content-detail-size);line-height:1.5;color:#FFFFFF;margin-top:6px">Since the first, in Dublin, 1962</div>
-            </div>
-            <div style="flex:1 1 160px;min-width:0;padding:6px 0">
-              <div style="font-family:var(--site-font);font-weight:700;font-size:var(--content-subheading-size);line-height:1.1;color:#FFD97A">Bernoulli Society</div>
-              <div style="font-family:var(--site-font);font-size:var(--content-detail-size);line-height:1.5;color:#FFFFFF;margin-top:6px">Sponsored by its European Regional Committee</div>
-            </div>
-          </aside>
-        </div>
-      </section>
+        </section>
+      </main>
       <div data-site-footer></div>
     </div>
   </body>
