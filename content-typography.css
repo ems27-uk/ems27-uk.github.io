@@ -56,6 +56,10 @@ a:focus-visible {
   flex: none;
 }
 
+.site-shell > footer {
+  margin-block-start: auto;
+}
+
 .site-main {
   flex: 1 0 auto;
   min-width: 0;
@@ -203,11 +207,12 @@ a:focus-visible {
 
 .home-page .site-main {
   display: flex;
+  flex-direction: column;
 }
 
 .home-hero {
   display: flex;
-  flex: 1;
+  flex: 1 0 auto;
   align-items: center;
   min-width: 0;
   background: #3B7F27;

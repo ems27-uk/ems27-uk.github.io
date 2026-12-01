@@ -1,8 +1,6 @@
 const headerSlot = document.querySelector('[data-site-header]');
 const footerSlot = document.querySelector('[data-site-footer]');
 
-headerSlot.parentElement.classList.add('site-shell');
-
 headerSlot.outerHTML = `
 <header class="site-header">
   <div class="site-container header-layout">
