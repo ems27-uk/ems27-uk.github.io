@@ -22,8 +22,8 @@
   --footer-detail-size: 0.875rem;
   --content-label-size: 0.875rem;
   --content-body-leading: 1.6;
-  --header-society-logo: clamp(10rem, 16vw, 14rem);
-  --header-ems-logo: clamp(6rem, min(10.5vw, 15svh), 9.5rem);
+  --header-society-logo: clamp(11rem, 18vw, 16rem);
+  --header-ems-logo: clamp(7rem, min(12vw, 18svh), 11rem);
   --footer-ems-logo: clamp(4rem, min(6vw, 11svh), 5.5rem);
 }
 
@@ -487,6 +487,11 @@ a:focus-visible {
 }
 
 @media (max-width: 540px) {
+  :root {
+    --header-society-logo: clamp(9rem, 40vw, 11rem);
+    --header-ems-logo: clamp(5.5rem, 25vw, 7rem);
+  }
+
   .footer-layout {
     grid-template-columns: minmax(0, 1fr);
   }
