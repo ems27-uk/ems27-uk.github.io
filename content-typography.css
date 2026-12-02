@@ -22,8 +22,8 @@
   --footer-detail-size: 0.875rem;
   --content-label-size: 0.875rem;
   --content-body-leading: 1.6;
-  --header-society-logo: clamp(8rem, 13vw, 11.5rem);
-  --header-ems-logo: clamp(4.5rem, min(8vw, 13svh), 7.5rem);
+  --header-society-logo: clamp(10rem, 16vw, 14rem);
+  --header-ems-logo: clamp(6rem, min(10.5vw, 15svh), 9.5rem);
   --footer-ems-logo: clamp(4rem, min(6vw, 11svh), 5.5rem);
 }
 
@@ -92,7 +92,7 @@ a:focus-visible {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-12) var(--space-24);
+  gap: var(--space-12) var(--space-16);
   padding-block: clamp(0.5rem, 1.4svh, 1rem);
 }
 
@@ -110,7 +110,7 @@ a:focus-visible {
   flex: 1;
   align-items: center;
   justify-content: center;
-  gap: var(--space-4) clamp(0.5rem, 1.4vw, 1.5rem);
+  gap: var(--space-4) clamp(0.5rem, 1vw, 1.25rem);
 }
 
 .site-nav a {
@@ -387,6 +387,59 @@ a:focus-visible {
   margin: var(--space-8) 0 0;
   color: #B34A00;
   font-weight: 600;
+}
+
+.committee-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-16);
+  margin-top: var(--space-32);
+}
+
+.committee-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-16);
+  min-width: 0;
+  padding: var(--card-padding);
+  border: 1px solid #D3DAD4;
+  border-radius: 14px;
+  background: #FFFFFF;
+}
+
+.committee-card .speaker-portrait {
+  width: clamp(4.5rem, 8vw, 6rem);
+}
+
+.committee-card .speaker-portrait img {
+  transform: scale(var(--portrait-scale, 1));
+  transform-origin: var(--portrait-origin, center);
+}
+
+.committee-card .speaker-name {
+  font-size: clamp(1rem, 1.45vw, 1.25rem);
+  overflow-wrap: anywhere;
+}
+
+.committee-chair {
+  display: inline-block;
+  margin-inline-start: var(--space-8);
+  color: #B34A00;
+  font-size: var(--content-label-size);
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .committee-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 420px) {
+  .committee-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 @media (max-width: 760px) {
