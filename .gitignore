@@ -14,3 +14,6 @@
 !/images/
 !/images/**
 /images/
+!/partner-logos/
+!/partner-logos/*.svg
+!/partner-logos/*.png
